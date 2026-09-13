@@ -1,6 +1,10 @@
 # privacy-policy
 
-[체인 퍼즐(가제)](http://policy.205.kr/ChainPuzzle)
+[빙글정원 개인정보처리방침](https://policy.205.kr/ChainPuzzle)
+
+[빙글정원 계정·데이터 삭제 요청](https://policy.205.kr/ChainPuzzle-delete.html)
+
+관리 지침: [빙글정원 개인정보·삭제 안내 관리](ChainPuzzle-maintenance.md)
 
 [엔트리 디버거](http://policy.205.kr/EntryDebugger)
 
