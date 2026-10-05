@@ -3,7 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>개인정보 처리방침 - 엔트리 디버거</title>
+    <meta name="description" content="Entry Debugger 크롬 확장 프로그램의 데이터 처리, 저장, 전송 및 삭제에 관한 개인정보처리방침">
+    <title>개인정보처리방침 - Entry Debugger</title>
+    <link rel="canonical" href="https://entry-debugger.205.kr/privacy.html">
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -54,44 +56,92 @@
             border-left: 4px solid #0366d6;
             margin-top: 20px;
         }
+
+        * { box-sizing: border-box; }
+        a { color: #075ca8; overflow-wrap: anywhere; }
+        code { overflow-wrap: anywhere; }
+        .privacy-highlight { padding: 16px; background: #f1f8ff; border-left: 4px solid #0366d6; }
+        .policy-source, .published-date { font-size: .9em; color: #555; }
+        @media (max-width: 600px) {
+            body { padding: 16px; }
+            .container { padding: 24px 20px; }
+            h1 { font-size: 1.65em; }
+        }
     </style>
 </head>
 <body>
+    <main class="container">
+        <h1>Entry Debugger 개인정보처리방침</h1>
+        <p class="date">최종 수정일: 2026년 10월 4일</p>
+        <p>Entry Debugger는 엔트리 작품의 디버깅을 돕기 위해 필요한 정보를 브라우저에서 처리합니다. 사용자가 작품을 저장하면 준비한 썸네일은 엔트리 서버로 전송됩니다.</p>
+        <p class="policy-source">이 페이지는 Chrome Web Store에 등록된 기존 정책 주소입니다. <a href="https://entry-debugger.205.kr/privacy.html">Entry Debugger 안내 사이트의 개인정보처리방침</a>과 같은 내용을 제공합니다.</p>
+        <p class="published-date">이 주소의 내용 갱신일: 2026년 10월 5일</p>
 
-    <div class="container">
-        <h1>개인정보 처리방침 (Privacy Policy)</h1>
-        <p class="date">시행일자: 2026년 2월 27일</p>
+    <p class="privacy-highlight"><strong>핵심 원칙:</strong> 확장이 읽는 작품 내용과 설정은 개발자 서버로 전송되지 않으며, 광고·분석·판매 목적으로 사용되지 않습니다.</p>
 
-        <p><strong>엔트리 디버거 (Entry Debugger)</strong> (이하 "본 확장 프로그램")는 사용자의 개인정보 보호를 최우선으로 생각하며, 구글 크롬 웹 스토어의 개발자 프로그램 정책 및 관련 개인정보 보호 법령을 철저히 준수합니다. 본 개인정보 처리방침은 본 확장 프로그램이 사용자의 데이터를 어떻게 취급하는지 안내하기 위해 작성되었습니다.</p>
+    <section class="privacy-section">
+      <h2>1. 적용 범위</h2>
+      <p>이 방침은 Chrome Web Store에서 제공되는 Entry Debugger(엔트리 디버깅 툴) 확장 프로그램에 적용됩니다.</p>
+    </section>
 
-        <h2>1. 개인정보의 수집 및 이용</h2>
-        <p>본 확장 프로그램은 <strong>어떠한 형태의 개인정보(이름, 이메일, IP 주소, 브라우징 기록 등)도 수집, 저장, 또는 외부 서버로 전송하지 않습니다.</strong> 본 확장 프로그램은 오직 사용자의 브라우저 내부(로컬 환경)에서만 동작하며, 서버나 데이터베이스를 별도로 운영하지 않는 순수 클라이언트 사이드(Client-side) 도구입니다.</p>
+    <section class="privacy-section">
+      <h2>2. 확장이 처리하는 정보</h2>
+      <ul>
+        <li>엔트리 만들기 화면의 변수, 리스트, 신호, 장면, 함수와 블록 정보</li>
+        <li>사용자가 디버깅 탭에서 직접 입력하거나 변경한 값</li>
+        <li>기능별 활성화 상태와 이미지 저장 배율 같은 확장 설정</li>
+        <li>사용자가 썸네일용으로 선택한 이미지·GIF·동영상과 브라우저에서 변환한 이미지(동영상 소리는 제외)</li>
+        <li>사용자가 캡처를 요청한 실행 화면과 다운로드용 PNG</li>
+        <li>커스텀 썸네일을 유지할 작품 ID와 작품별 유지 여부</li>
+      </ul>
+      <p>작품 정보는 사용자에게 디버깅 기능을 제공하기 위해 현재 페이지에서만 읽거나 수정합니다. 일반 설정과 작품별 썸네일 유지 여부는 Chrome의 <code>storage.local</code>에 저장됩니다. 작품별 키는 <code>thumbnailManager.project.&lt;작품 ID&gt;</code>이며 값은 유지 여부입니다. 부스트와 프레임 프로파일러의 활성화 여부는 초기 실행에 반영하기 위해 엔트리 사이트의 로컬 저장소에도 기록합니다.</p>
+    </section>
 
-        <h2>2. 사용자 데이터 접근 권한 및 목적</h2>
-        <p>본 확장 프로그램은 엔트리(Entry) 작품 만들기 환경에서 디버깅 기능을 제공하기 위해 아래와 같은 최소한의 권한만을 요청합니다.</p>
-        <ul>
-            <li><strong>호스트 권한 (<code>*://playentry.org/*</code>) 및 Scripting 권한:</strong> 사용자가 현재 작업 중인 엔트리 웹페이지 내의 변수, 리스트, 신호(Message) 데이터를 읽고 쓰기 위해 사용됩니다. 이 데이터는 확장 프로그램 패널에 실시간으로 표시하기 위한 목적(디버깅)으로만 사용되며, 브라우저 메모리 상에서 임시로 처리된 후 즉시 소멸합니다. 어떠한 데이터도 외부로 유출되거나 추적 용도로 사용되지 않습니다.</li>
-        </ul>
+    <section class="privacy-section">
+      <h2>3. 수집과 외부 전송</h2>
+      <p>Entry Debugger는 작품 내용, 선택한 미디어, 캡처 결과, 설정이나 사용 기록을 개발자 서버 또는 광고·분석 서비스로 전송하지 않습니다. 별도의 분석 도구, 광고 SDK, 원격 실행 코드도 사용하지 않습니다. 이미지·영상 변환과 실행 화면 캡처는 브라우저에서 이루어집니다. 파일을 선택한 것만으로 서버에 업로드하지 않습니다.</p>
+    </section>
 
-        <h2>3. 개인정보의 제3자 제공 및 공유</h2>
-        <p>본 확장 프로그램은 수집하는 개인정보가 없으므로, 제3자에게 데이터를 제공하거나 공유하는 일 또한 절대 발생하지 않습니다. 사용자의 작업 내역과 디버깅 로그는 전적으로 사용자의 PC 내부에만 머뭅니다.</p>
+    <section class="privacy-section">
+      <h2>4. 이용 목적</h2>
+      <p>처리되는 정보는 변수와 리스트 확인·수정, 신호 전송, 장면 이동, 함수 사용 위치 확인 및 미디어 변환, 썸네일 유지, 실행 화면 이미지 다운로드 등 사용자가 요청한 기능을 제공하는 데만 사용됩니다. 사용자가 엔트리에서 작품 저장을 실행하면 준비한 썸네일을 엔트리의 기존 HTTPS 업로드 경로로 전송합니다. 같은 작품의 커스텀 썸네일을 유지할 때는 썸네일 재업로드만 생략하며 작품 내용 저장은 엔트리가 처리합니다. 이 전송은 사용자의 엔트리 저장 요청에 따른 것으로 개발자 서버의 수집과 구분됩니다.</p>
+    </section>
 
-        <h2>4. 개인정보의 파기</h2>
-        <p>수집 및 저장하는 개인정보가 없으므로 파기할 데이터가 존재하지 않습니다. 사용자가 크롬 브라우저에서 본 확장 프로그램을 '삭제(Remove)'하는 즉시, 프로그램과 관련된 모든 권한과 로컬 기능이 영구적으로 제거됩니다.</p>
+    <section class="privacy-section">
+      <h2>5. 보관과 삭제</h2>
+      <ul>
+        <li>작품 JSON과 선택한 이미지·영상, 변환 결과를 확장 저장소에 보관하지 않습니다. 미리보기·적용 대기용 미디어는 페이지 메모리에서 일시적으로 처리하며 제거, 작품 이동, 기능 OFF 또는 페이지 종료 시 해제합니다. 저장 성공 후에도 임시 캡처 훅을 해제합니다.</li>
+        <li>일반 설정과 작품별 유지 플래그는 해당 브라우저의 확장 저장소에 남습니다. 설정 초기화는 일반 기능 설정을 기본값으로 되돌리며, 저장한 커스텀 썸네일을 보호하기 위해 작품별 유지 플래그는 삭제하지 않습니다.</li>
+        <li>작품별 기록은 해당 작품의 썸네일 관리자에서 <strong>제거</strong>를 눌러 삭제합니다. 다음 작품 저장부터 기본 썸네일로 변경됩니다. 기능 OFF만으로는 이 기록이 삭제되지 않습니다. Chrome에서 확장 프로그램을 삭제하면 확장의 로컬 설정과 모든 작품별 기록이 제거됩니다. 엔트리 사이트에 기록한 부스트와 프레임 프로파일러의 활성화 여부는 확장 삭제와 별개로 남을 수 있으며 해당 사이트 데이터 삭제로 제거할 수 있습니다.</li>
+        <li>다운로드한 캡처 파일은 사용자가 직접 삭제합니다. 이미 엔트리에 저장된 작품·썸네일은 확장의 설정 초기화나 삭제로 제거되지 않으며 엔트리에서 관리합니다. 유지된 서버 썸네일의 미리보기를 열면 해당 이미지를 엔트리에서 불러옵니다.</li>
+      </ul>
+    </section>
 
-        <h2>5. 아동의 개인정보 보호</h2>
-        <p>본 확장 프로그램은 모든 연령대의 사용자가 안전하게 사용할 수 있습니다. 우리는 만 13세 미만 아동의 개인정보를 포함하여 그 누구의 데이터도 고의로 수집하지 않습니다.</p>
+    <section class="privacy-section">
+      <h2>6. 권한과 사이트 접근</h2>
+      <p>확장은 일반 설정과 작품별 썸네일 유지 여부 저장을 위해 <code>storage</code> 권한을 사용하며, <code>https://playentry.org/ws/*</code> 형태의 엔트리 만들기 화면에서만 콘텐츠 스크립트를 실행합니다.</p>
+    </section>
 
-        <h2>6. 개인정보 보호 책임자 및 문의처</h2>
-        <p>본 개인정보 처리방침에 대한 질문이나 확장 프로그램 사용과 관련된 문의 사항이 있으신 경우, 아래의 연락처로 문의해 주시기 바랍니다.</p>
-        
-        <div class="contact-info">
-            <ul>
-                <li><strong>개발자 및 개인정보 보호 책임자:</strong> 이영호</li>
-                <li><strong>문의 (이메일):</strong> <a href="mailto:205@205.kr">205@205.kr</a></li>
-            </ul>
-        </div>
-    </div>
+    <section class="privacy-section">
+      <h2>7. 제3자 제공과 판매</h2>
+      <p>사용자가 요청한 엔트리 작품 저장에 필요한 전송 외에 사용자 데이터를 제3자에게 제공하거나 판매하지 않으며, 맞춤형 광고 또는 신용 평가에 사용하지 않습니다. 엔트리에 저장된 데이터에는 엔트리의 개인정보처리방침과 보관·삭제 절차가 적용됩니다.</p>
+    </section>
 
+    <section class="privacy-section">
+      <h2>8. 외부 링크</h2>
+      <p>확장 또는 소개 페이지에서 사용자가 직접 외부 링크를 열면 해당 사이트의 개인정보처리방침이 적용됩니다. 링크 열기와 이 방침에 설명한 엔트리 작품 저장은 서로 별개의 사용자 동작입니다.</p>
+    </section>
+
+    <section class="privacy-section">
+      <h2>9. 방침 변경</h2>
+      <p>기능 또는 데이터 처리 방식이 바뀌면 이 페이지를 갱신하고 시행일을 변경합니다. Chrome Web Store의 개인정보 공개 항목도 실제 동작과 일치하도록 유지합니다.</p>
+    </section>
+
+    <section class="privacy-section">
+      <h2>10. 문의</h2>
+      <p>개인정보 보호 또는 확장 프로그램 관련 문의는 개발자 홈페이지 <a href="https://205.kr/" target="_blank" rel="noopener">205.kr</a> 또는 Chrome Web Store 지원 채널을 이용해 주세요.</p>
+      <p>Entry Debugger는 Chrome Web Store 사용자 데이터 정책과 Limited Use 요구사항을 준수합니다.</p>
+    </section>
+    </main>
 </body>
 </html>

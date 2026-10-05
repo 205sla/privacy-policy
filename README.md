@@ -6,7 +6,9 @@
 
 관리 지침: [빙글정원 개인정보·삭제 안내 관리](ChainPuzzle-maintenance.md)
 
-[엔트리 디버거](http://policy.205.kr/EntryDebugger)
+[엔트리 디버거](https://policy.205.kr/EntryDebugger)
+
+관리 지침: [Entry Debugger 개인정보처리방침 관리](EntryDebugger-maintenance.md)
 
 [엔트리 세이브 매니저](http://policy.205.kr/EntrySaveManager)
 
