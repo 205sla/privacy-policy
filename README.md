@@ -14,6 +14,8 @@
 
 [엔트리 작품 합치기 확장 프로그램](http://policy.205.kr/EntryMergeExtension)
 
+[엔트리 화정](https://policy.205.kr/EntryHwajeong.html)
+
 [Entry Online](https://policy.205.kr/EntryOnline.html)
 
 [Entry Online 개발자 도구](http://policy.205.kr/EntryOnlineDevtools.html)
