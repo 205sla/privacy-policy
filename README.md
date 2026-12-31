@@ -21,3 +21,5 @@
 [Entry Online 개발자 도구](http://policy.205.kr/EntryOnlineDevtools.html)
 
 관리 지침: [Entry Online 개인정보처리방침 관리](EntryOnline-maintenance.md)
+
+[엔트리 AI 도우미 개인정보 처리방침](https://policy.205.kr/EntryAIAssistant.html)
